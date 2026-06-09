@@ -1,0 +1,21 @@
+server:
+  port: 8082
+  mode: release
+
+database:
+  driver: sqlite
+  dsn: data/voting.db
+
+jwt:
+  secret: voting-system-secret-2024
+  expire_hour: 24
+  issuer: voting-system
+
+cache:
+  type: memory
+  capacity: 10000
+  ttl: 300
+
+log:
+  level: info
+  format: json
